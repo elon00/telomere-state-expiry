@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms telomere_state_expiry_reentrancy_blocked
+#print axioms telomere_state_expiry_underpaid_rejected
+#print axioms telomere_state_expiry_zero_owner_rejected
+#print axioms telomere_state_expiry_mint_preserves_cap
+#print axioms telomere_state_expiry_mint_conserves_supply_diff
+end LeanVerify
